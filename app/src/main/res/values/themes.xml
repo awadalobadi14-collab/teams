@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.TeamSync" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">@color/ts_navy</item>
+        <item name="android:colorPrimaryDark">@color/ts_navy_dark</item>
+        <item name="android:colorAccent">@color/ts_teal</item>
+        <item name="android:windowBackground">@color/ts_bg</item>
+        <item name="android:textColorPrimary">@color/ts_text_primary</item>
+        <item name="android:textColorSecondary">@color/ts_text_secondary</item>
+    </style>
+</resources>

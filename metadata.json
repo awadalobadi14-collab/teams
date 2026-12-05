@@ -1,0 +1,6 @@
+{
+  "name": "TeamSync",
+  "description": "Five-screen collaborative project tracker for planning milestones, managing tasks, tracking progress, and reviewing final team reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+    <!-- Soft sky surface -->
+    <path
+        android:fillColor="#F0F6FA"
+        android:pathData="M0,0h320v180h-320z" />
+    <!-- Decorative corner arcs -->
+    <path
+        android:fillColor="#DCEAF5"
+        android:pathData="M0,0 L110,0 C85,48 45,75 0,90 Z" />
+    <path
+        android:fillColor="#E3F7F4"
+        android:pathData="M320,180 L200,180 C225,130 270,105 320,95 Z" />
+    <!-- Document card shadow -->
+    <path
+        android:fillColor="#CBD8E6"
+        android:pathData="M86,28 h152 a14,14 0 0 1 14,14 v104 a14,14 0 0 1 -14,14 h-152 a14,14 0 0 1 -14,-14 v-104 a14,14 0 0 1 14,-14 z" />
+    <!-- Document card -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M82,24 h152 a14,14 0 0 1 14,14 v104 a14,14 0 0 1 -14,14 h-152 a14,14 0 0 1 -14,-14 v-104 a14,14 0 0 1 14,-14 z" />
+    <!-- Top navy header bar inside card -->
+    <path
+        android:fillColor="#1D3557"
+        android:pathData="M82,24 h152 a14,14 0 0 1 14,14 v18 h-180 v-18 a14,14 0 0 1 14,-14 z" />
+    <!-- Summary bar rows -->
+    <path
+        android:fillColor="#2EC4B6"
+        android:pathData="M84,72 h96 a4,4 0 0 1 0,8 h-96 a4,4 0 0 1 0,-8 z" />
+    <path
+        android:fillColor="#FFB703"
+        android:pathData="M84,90 h124 a4,4 0 0 1 0,8 h-124 a4,4 0 0 1 0,-8 z" />
+    <path
+        android:fillColor="#FF6B6B"
+        android:pathData="M84,108 h74 a4,4 0 0 1 0,8 h-74 a4,4 0 0 1 0,-8 z" />
+    <path
+        android:fillColor="#D9E2EC"
+        android:pathData="M84,126 h108 a4,4 0 0 1 0,8 h-108 a4,4 0 0 1 0,-8 z" />
+    <!-- Approval seal badge -->
+    <path
+        android:fillColor="#2EC4B6"
+        android:pathData="M238,118 m-24,0 a24,24 0 1,0 48,0 a24,24 0 1,0 -48,0" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M227,118 l7,8 l15,-16" />
+</vector>

@@ -1,0 +1,84 @@
+<resources>
+    <string name="app_name">TeamSync</string>
+
+    <!-- Common -->
+    <string name="btn_next">Next</string>
+    <string name="btn_back">Back</string>
+    <string name="btn_home">Home</string>
+    <string name="btn_save_continue">Save &amp; Continue</string>
+
+    <!-- Screen 1: MainActivity (Sara) -->
+    <string name="step_sara_badge">STEP 1 OF 5 • SARA (HOME)</string>
+    <string name="main_title">TeamSync Workspace</string>
+    <string name="main_subtitle">Configure your shared project details. Every screen reads and updates TeamSyncPrefs automatically.</string>
+    <string name="cd_hero_banner">TeamSync collaboration workspace illustration</string>
+    <string name="label_project_name">Project Name</string>
+    <string name="hint_project_name">e.g. Smart Campus Companion</string>
+    <string name="label_team_lead">Team Coordinator</string>
+    <string name="hint_team_lead">e.g. Sara</string>
+    <string name="label_project_goal">Project Objective</string>
+    <string name="hint_project_goal">Short summary of the team deliverable</string>
+    <string name="label_project_track">Project Track</string>
+    <string name="track_mobile">Mobile App</string>
+    <string name="track_web">Web Platform</string>
+    <string name="track_ai">AI &amp; Data</string>
+    <string name="btn_next_milestones">Next: Milestones →</string>
+
+    <!-- Screen 2: MilestonesActivity (Jana) -->
+    <string name="step_jana_badge">STEP 2 OF 5 • JANA (MILESTONES)</string>
+    <string name="milestones_title">Project Milestones</string>
+    <string name="milestones_subtitle">Define the active milestone and check off completed roadmap phases.</string>
+    <string name="cd_milestones_banner">Project roadmap milestones illustration</string>
+    <string name="label_milestone_title">Active Milestone Title</string>
+    <string name="hint_milestone_title">e.g. Beta Prototype Release</string>
+    <string name="label_milestone_deadline">Target Deadline</string>
+    <string name="hint_milestone_deadline">e.g. Week 6 • May 24</string>
+    <string name="label_phases_checklist">Roadmap Phases</string>
+    <string name="phase_planning">Phase 1: Planning &amp; Requirements</string>
+    <string name="phase_design">Phase 2: UI/UX &amp; Architecture</string>
+    <string name="phase_dev">Phase 3: Core Implementation</string>
+    <string name="phase_test">Phase 4: Testing &amp; Polish</string>
+    <string name="btn_next_tasks">Next: Tasks →</string>
+
+    <!-- Screen 3: TasksActivity (Aljazi) -->
+    <string name="step_aljazi_badge">STEP 3 OF 5 • ALJAZI (TASKS)</string>
+    <string name="tasks_title">Team Task Board</string>
+    <string name="tasks_subtitle">Assign priority tasks and track team checklist completion.</string>
+    <string name="cd_tasks_banner">Team task cards and checkmarks illustration</string>
+    <string name="label_task_title">Primary Task Title</string>
+    <string name="hint_task_title">e.g. Connect SharedPreferences across screens</string>
+    <string name="label_task_assignee">Assigned Team Member</string>
+    <string name="hint_task_assignee">e.g. Aljazi</string>
+    <string name="label_task_priority">Priority Level</string>
+    <string name="priority_high">High</string>
+    <string name="priority_medium">Medium</string>
+    <string name="priority_low">Low</string>
+    <string name="label_tasks_checklist">Sprint Checklist</string>
+    <string name="task_primary_done">Primary task completed</string>
+    <string name="task_ui_done">XML LinearLayout screens designed</string>
+    <string name="task_logic_done">TeamSyncPrefs data keys verified</string>
+    <string name="task_review_done">Team peer review completed</string>
+    <string name="btn_next_progress">Next: Progress →</string>
+
+    <!-- Screen 4: ProgressActivity (Fajr) -->
+    <string name="step_fajr_badge">STEP 4 OF 5 • FAJR (PROGRESS)</string>
+    <string name="progress_title">Sprint Progress</string>
+    <string name="progress_subtitle">Adjust overall completion and record status notes before generating the final report.</string>
+    <string name="cd_progress_banner">Rising progress bars and completion rings illustration</string>
+    <string name="label_overall_completion">Overall Completion</string>
+    <string name="switch_on_track">Project is on schedule</string>
+    <string name="label_progress_notes">Progress &amp; Blockers Note</string>
+    <string name="hint_progress_notes">e.g. All 5 screens integrated and synced cleanly</string>
+    <string name="btn_next_report">Next: Final Report →</string>
+
+    <!-- Screen 5: ReportActivity (Rana) -->
+    <string name="step_rana_badge">STEP 5 OF 5 • RANA (REPORT)</string>
+    <string name="report_title">TeamSync Final Report</string>
+    <string name="report_subtitle">Live consolidated summary aggregated from TeamSyncPrefs across all five screens.</string>
+    <string name="cd_report_banner">Consolidated final project report illustration</string>
+    <string name="checkbox_approve_report">Approve &amp; sign off final team report</string>
+    <string name="label_reviewer_comment">Reviewer Sign-off Comment</string>
+    <string name="hint_reviewer_comment">e.g. Ready for final presentation</string>
+    <string name="btn_reset_prefs">Reset Data</string>
+    <string name="btn_back_home">Save &amp; Home</string>
+</resources>

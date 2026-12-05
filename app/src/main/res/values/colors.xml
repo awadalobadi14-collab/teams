@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ts_navy">#1D3557</color>
+    <color name="ts_navy_dark">#142640</color>
+    <color name="ts_teal">#2EC4B6</color>
+    <color name="ts_teal_dark">#1A9E91</color>
+    <color name="ts_teal_soft">#E6F8F6</color>
+    <color name="ts_coral">#FF6B6B</color>
+    <color name="ts_coral_soft">#FFF0F0</color>
+    <color name="ts_amber">#FFB703</color>
+    <color name="ts_amber_soft">#FFF8E6</color>
+    <color name="ts_bg">#F4F7FA</color>
+    <color name="ts_surface">#FFFFFF</color>
+    <color name="ts_border">#D8E2EE</color>
+    <color name="ts_text_primary">#102A43</color>
+    <color name="ts_text_secondary">#486581</color>
+    <color name="ts_text_muted">#829AB1</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
